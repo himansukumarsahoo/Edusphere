@@ -1,0 +1,62 @@
+{
+  "teachers": [
+    {
+      "id": "1"
+    },
+    {
+      "id": "4771",
+      "teachername": "agu",
+      "email": "stitappatra@gmail.com",
+      "password": "1234",
+      "age": "28",
+      "subject": "physics"
+    },
+    {
+      "id": "6ad2",
+      "teachername": "kamalakanta rout",
+      "email": "kkrout@gmail.com",
+      "password": "12",
+      "age": "23",
+      "subject": "mathematics"
+    },
+    {
+      "id": "95c3",
+      "teachername": "Himansu",
+      "email": "h@gmail.com",
+      "password": "1234",
+      "age": "23",
+      "subject": "SQL"
+    }
+  ],
+  "students": [
+    {
+      "id": "1"
+    },
+    {
+      "id": "2468",
+      "fullname": "daf",
+      "dob": "2025-11-04",
+      "gender": "male",
+      "mobile": "123456",
+      "email": "h@gmail.com",
+      "aadhar": "2345",
+      "mark10": "34",
+      "mark12": "45",
+      "gradmark": "45",
+      "address": "fsdgergsg"
+    },
+    {
+      "id": "d477",
+      "fullname": "Ranjan",
+      "dob": "2025-10-26",
+      "gender": "female",
+      "mobile": "44546775",
+      "email": "narendra@gmail.com",
+      "aadhar": "45796",
+      "mark10": "47",
+      "mark12": "78",
+      "gradmark": "12",
+      "address": "krnwkj"
+    }
+  ]
+}
